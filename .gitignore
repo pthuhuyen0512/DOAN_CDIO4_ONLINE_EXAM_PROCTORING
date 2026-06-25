@@ -1,0 +1,12 @@
+# Bỏ qua thư mục datasets
+datasets/
+
+# Bỏ qua thư mục môi trường ảo venv
+venv/
+
+# Bỏ qua các file cache tự sinh của Python (nếu có)
+__pycache__/
+*.pyc
+
+training/training_result/
+
